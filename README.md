@@ -34,4 +34,4 @@ Spotify Top 50 World Dataset.
 The dashboard helps stakeholders understand music trends, artist performance, song popularity and content distribution.
 
 ## Author
-Your Name
+Chetna Kushwaha
